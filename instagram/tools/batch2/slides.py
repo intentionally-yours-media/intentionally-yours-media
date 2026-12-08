@@ -85,16 +85,16 @@ def kids_cover(fid, bg, banner, eyebrow, title, lines, price):
 
 kids_cover("F11_cover", "#DCEBF5", "#2F5D8C", "WINTER BREAK, SORTED",
            "10 winter pages<br>to print tonight",
-           "Mittens, sledding, penguins<br>and a snowy village. Ages 4–8.", "99¢ · instant download")
+           "Mittens, sledding, penguins<br>and a snowy village. Ages 4–8.", "Winter Break Bundle · $4.99")
 kids_cover("F13_cover", "#DCE8D9", "#3F6B4E", "FOR KIDS, EVERY SUNDAY",
            "A weekly check-in<br>kids fill in themselves",
            "3 styles in one printable:<br>Adventure, Sunshine and Classic.", "$4.99 · instant download")
 kids_cover("F16_cover", "#F7DAD6", "#B4423A", "PRINT TONIGHT",
            "Color tomorrow.",
-           "10 holiday kindness pages:<br>gingerbread, cocoa, snow globes<br>and more. Ages 4–8.", "99¢ · instant download")
+           "10 holiday kindness pages:<br>gingerbread, cocoa, snow globes<br>and more. Ages 4–8.", "Winter Break Bundle · $4.99")
 kids_cover("F19_cover", "#FBEFC4", "#C77A12", "FAMILY GOALS NIGHT",
            "My Brave Year",
-           "9 coloring pages plus a<br>“My Big Year” goals page.<br>Ages 4–8.", "99¢ · instant download")
+           "9 coloring pages plus a<br>“My Big Year” goals page.<br>Ages 4–8.", "Winter Break Bundle · $4.99")
 
 # ---------- F12: four numbers carousel (4:5) ----------
 frame("F12_1", f'''{sp(190)}<div class="eb">Agents, read this before January</div>{sp(40)}

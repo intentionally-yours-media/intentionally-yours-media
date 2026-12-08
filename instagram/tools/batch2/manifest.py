@@ -9,7 +9,8 @@ WORKBOOK = STORE + "the-intentional-agent-business-planning-workbook-printable"
 KIDS = {"ww": STORE + "winter-wonder-coloring-pages-for-kids-printable",
         "ci": STORE + "kids-weekly-check-in-worksheet-printable-3-styles",
         "hk": STORE + "holiday-kindness-coloring-pages-for-kids-printable",
-        "by": STORE + "my-brave-year-coloring-pages-for-kids-printable"}
+        "by": STORE + "my-brave-year-coloring-pages-for-kids-printable",
+        "bundle": STORE + "winter-break-kids-bundle-30-affirmation-coloring-pages-weekly-check-in-printable"}
 
 TAG_AGENT = "#realestateagent #realtorlife #realestateplanner #2027planner #realestatebusiness #businessplanning #realtortips #agentlife #goalsetting #realtorsofinstagram"
 TAG_KIDS = "#printablesforkids #coloringpagesforkids #kidsactivities #winterbreak #kidsprintables #homeschoolmom #classroomparty #screenfreeactivities #momlife #intentionallyyours"
@@ -24,10 +25,10 @@ def add(id, type, when, media, text="", first="", link=None, note=""):
 
 # ---------------- Feed ----------------
 add("F11", "post", "2026-12-16T07:30:00-05:00", [
-    img(FEED + "F11_cover.jpg", "Winter Wonder coloring pages: 10 winter pages to print tonight, ages 4 to 8, 99 cents, instant download."),
+    img(FEED + "F11_cover_v2.jpg", "Winter Wonder coloring pages: 10 winter pages to print tonight, ages 4 to 8, part of the Winter Break Bundle for $4.99."),
     img(CDN + "ww_1.jpg", "Winter Wonder Coloring Pages for Kids product image."),
     img(CDN + "ww_2.jpg", "Pages from the Winter Wonder coloring pack.")],
-    "Winter break has a lot of hours in it. ❄️\n\nWinter Wonder is 10 coloring pages with no holidays in sight: mittens on a clothesline, a bunny in the snowy woods, penguins, sledding and a cozy village at night. Thick lines and big spaces made for crayons, ages 4 to 8.\n\n99¢, instant download. Print as many copies as your crew needs.\n\nShop at itsintentionallyyours.com",
+    "Winter break has a lot of hours in it. ❄️\n\nWinter Wonder is 10 coloring pages with no holidays in sight: mittens on a clothesline, a bunny in the snowy woods, penguins, sledding and a cozy village at night. Thick lines and big spaces made for crayons, ages 4 to 8.\n\nIt's part of the Winter Break Kids Bundle: 30 coloring pages (Winter Wonder, Holiday Kindness and My Brave Year) plus the Kids Weekly Check-In, all for $4.99. Instant download, and you can print as many copies as your crew needs.\n\nShop at itsintentionallyyours.com",
     TAG_KIDS)
 add("F12", "post", "2026-12-17T07:30:00-05:00",
     [img(FEED + f"F12_{i}.jpg", a) for i, a in enumerate([
@@ -43,7 +44,7 @@ add("F13", "post", "2026-12-18T07:30:00-05:00", [
     img(FEED + "F13_cover.jpg", "Kids Weekly Check-In: a weekly check-in kids fill in themselves, 3 styles in one printable, $4.99."),
     img(CDN + "ci_1.jpg", "Kids Weekly Check-In Worksheet product image."),
     img(CDN + "ci_2.jpg", "The three Kids Weekly Check-In styles.")],
-    "A five-minute Sunday habit for the little ones. 🌱\n\nThe Kids Weekly Check-In is a page kids fill in themselves to look back on their week and look ahead to the next one. Three styles in one printable: Adventure, Sunshine and Classic, so every kid can pick their favorite.\n\nA calm way to start the new year's routine. $4.99, instant download.\n\nShop at itsintentionallyyours.com",
+    "A five-minute Sunday habit for the little ones. 🌱\n\nThe Kids Weekly Check-In is a page kids fill in themselves to look back on their week and look ahead to the next one. Three styles in one printable: Adventure, Sunshine and Classic, so every kid can pick their favorite.\n\nA calm way to start the new year's routine. $4.99, instant download.\n\nWant more for winter break? The Winter Break Kids Bundle includes the Check-In plus 30 coloring pages, for the same $4.99.\n\nShop at itsintentionallyyours.com",
     TAG_KIDS.replace("#winterbreak", "#kidsroutine"))
 add("F14", "post", "2026-12-20T07:00:00-05:00", [img(FEED + "F14.jpg", "Three questions for a quiet Sunday: What am I proud of this year? What am I ready to leave behind? What do I want more of in 2027?")],
     "Before 2026 closes, give yourself one quiet hour.\n\nWhat am I proud of this year?\nWhat am I ready to leave behind?\nWhat do I want more of in 2027?\n\nWrite the answers down. They make a better starting point for next year than any number.\n\nSave this for tonight.",
@@ -52,11 +53,11 @@ add("F15", "post", "2026-12-21T07:30:00-05:00", [img(FEED + "F15.jpg", "The Busi
     "No shipping. No waiting. Plan your 2027 tonight.\n\nThe Business Planning Workbook is the full planning guide on its own: your life aspirations, your Net Goal, the conversation math and your year at a glance, plus a bonus Conversation Game Plan.\n\nAs a printable download it's $15 and lands in your inbox right after checkout. Print it, grab a pen, and you'll have your 2027 numbers before the holidays are over.\n\nShop at itsintentionallyyours.com",
     TAG_AGENT)
 add("F16", "post", "2026-12-22T07:30:00-05:00", [
-    img(FEED + "F16_cover.jpg", "Print tonight, color tomorrow: 10 holiday kindness coloring pages, ages 4 to 8, 99 cents."),
+    img(FEED + "F16_cover_v2.jpg", "Print tonight, color tomorrow: 10 holiday kindness coloring pages, ages 4 to 8, part of the Winter Break Bundle for $4.99."),
     img(CDN + "hk_1.jpg", "Holiday Kindness Coloring Pages for Kids product image."),
     img(CDN + "hk_2.jpg", "Pages from the Holiday Kindness coloring pack."),
     img(CDN + "hk_3.jpg", "More pages from the Holiday Kindness coloring pack.")],
-    "Print tonight. Color tomorrow. 🎄\n\nHoliday Kindness is 10 coloring pages for ages 4 to 8: gingerbread, cocoa, stockings on the mantel, a snowman, a snow globe and more. Perfect for the kids' table, a classroom party or a slow morning at home.\n\n99¢, instant download. Print as many as you need.\n\nShop at itsintentionallyyours.com",
+    "Print tonight. Color tomorrow. 🎄\n\nHoliday Kindness is 10 coloring pages for ages 4 to 8: gingerbread, cocoa, stockings on the mantel, a snowman, a snow globe and more. Perfect for the kids' table, a classroom party or a slow morning at home.\n\nGet it in the Winter Break Kids Bundle: 30 coloring pages plus the Kids Weekly Check-In for $4.99. Instant download, print as many as you need.\n\nShop at itsintentionallyyours.com",
     TAG_KIDS.replace("#winterbreak", "#christmasactivities"))
 add("F17", "post", "2026-12-23T07:30:00-05:00",
     [img(FEED + f"F17_{i}.jpg", a) for i, a in enumerate([
@@ -71,10 +72,10 @@ add("F18", "post", "2026-12-27T07:00:00-05:00", [img(FEED + "F18.jpg", "What doe
     "A slow Sunday exercise for the last week of the year.\n\nRate each area of your life from 1 to 10 as it stands today: family, health, career, money, adventure, giving back.\n\nThen, for each one, write one line about what a 10 would look like in 2027. Not a resolution. Just a picture.\n\nThat list is where a good plan starts. Save this for a quiet hour.",
     TAG_MIND)
 add("F19", "post", "2026-12-29T07:30:00-05:00", [
-    img(FEED + "F19_cover.jpg", "My Brave Year coloring pages: 9 coloring pages plus a My Big Year goals page, ages 4 to 8, 99 cents."),
+    img(FEED + "F19_cover_v2.jpg", "My Brave Year coloring pages: 9 coloring pages plus a My Big Year goals page, ages 4 to 8, part of the Winter Break Bundle for $4.99."),
     img(CDN + "by_1.jpg", "My Brave Year Coloring Pages for Kids product image."),
     img(CDN + "by_2.jpg", "Pages from the My Brave Year coloring pack.")],
-    "Family goals night, kid edition. ⭐\n\nMy Brave Year is 9 coloring pages plus a \"My Big Year\" goals page where kids write or draw what they want to try in 2027. Color together, then share your goals around the table.\n\nAges 4 to 8. 99¢, instant download.\n\nShop at itsintentionallyyours.com",
+    "Family goals night, kid edition. ⭐\n\nMy Brave Year is 9 coloring pages plus a \"My Big Year\" goals page where kids write or draw what they want to try in 2027. Color together, then share your goals around the table.\n\nAges 4 to 8. Part of the Winter Break Kids Bundle: 30 coloring pages plus the Kids Weekly Check-In for $4.99, instant download.\n\nShop at itsintentionallyyours.com",
     TAG_KIDS.replace("#winterbreak", "#newyearwithkids"))
 add("F20", "post", "2026-12-30T07:30:00-05:00", [img(FEED + "F20.jpg", "Pick your word for 2027: Focus, Steady, Bold, Grow, Present, Brave, Ease, Build, Trust.")],
     "One word for the whole year. What's yours? 👇\n\nFocus. Steady. Bold. Grow. Present. Brave. Ease. Build. Trust.\n\nPick one, or bring your own, and tell us in the comments. Then write it somewhere you'll see it every week.",
@@ -98,16 +99,16 @@ add("R9", "reel", "2026-12-30T19:00:00-05:00", [vid(EXTRA + "R9_first_week.mp4")
     "Plan your first week of 2027 on Sunday, January 3.\n\nThree goals for the week. Up to 20 people to reach out to. The month at a glance.\n\nYour first week starts on page one of The Intentional Agent. Link in bio.", TAG_AGENT, note="track 07 Forward")
 
 # ---------------- Stories ----------------
-add("S9", "story", "2026-12-17T12:00:00-05:00", [img(CDN + "ww_1.jpg", "Winter Wonder coloring pages")], link=KIDS["ww"], note="image story")
+add("S9", "story", "2026-12-17T12:00:00-05:00", [img(CDN + "ww_1.jpg", "Winter Wonder coloring pages")], link=KIDS["bundle"], note="image story")
 add("S10", "story", "2026-12-18T12:00:00-05:00", [vid(EXTRA + "S10_plan_your_week.mp4")], note="track 07 Forward")
 add("S11", "story", "2026-12-19T12:00:00-05:00", [img(CDN + "ci_1.jpg", "Kids Weekly Check-In")], link=KIDS["ci"], note="image story")
 add("S12", "story", "2026-12-20T19:30:00-05:00", [vid(EXTRA + "S12_three_questions.mp4")], note="track 05 Golden Hour")
 add("S13", "story", "2026-12-21T12:00:00-05:00", [vid(EXTRA + "S13_gift.mp4")], link=PLANNER, note="track 02 Momentum")
-add("S14", "story", "2026-12-22T18:00:00-05:00", [img(CDN + "hk_1.jpg", "Holiday Kindness coloring pages")], link=KIDS["hk"], note="image story")
-add("S15", "story", "2026-12-23T12:00:00-05:00", [img(CDN + "ww_2.jpg", "Winter Wonder coloring pages")], link=KIDS["ww"], note="image story")
+add("S14", "story", "2026-12-22T18:00:00-05:00", [img(CDN + "hk_1.jpg", "Holiday Kindness coloring pages")], link=KIDS["bundle"], note="image story")
+add("S15", "story", "2026-12-23T12:00:00-05:00", [img(CDN + "ww_2.jpg", "Winter Wonder coloring pages")], link=KIDS["bundle"], note="image story")
 add("S16", "story", "2026-12-24T12:00:00-05:00", [vid(EXTRA + "S16_rest.mp4")], note="track 05 Golden Hour")
 add("S17", "story", "2026-12-26T12:00:00-05:00", [vid(EXTRA + "S17_six_days.mp4")], link=PLANNER, note="track 08 Big Year")
-add("S18", "story", "2026-12-28T12:00:00-05:00", [img(CDN + "by_1.jpg", "My Brave Year coloring pages")], link=KIDS["by"], note="image story")
+add("S18", "story", "2026-12-28T12:00:00-05:00", [img(CDN + "by_1.jpg", "My Brave Year coloring pages")], link=KIDS["bundle"], note="image story")
 add("S19", "story", "2026-12-30T12:00:00-05:00", [vid(EXTRA + "S19_your_word.mp4")], note="track 03 Clear Path")
 add("S20", "story", "2026-12-31T12:00:00-05:00", [vid(EXTRA + "S20_page_one.mp4")], link=PLANNER, note="track 08 Big Year")
 
